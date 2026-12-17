@@ -3,8 +3,8 @@
   "short_name": "zahiaTracker",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f2f7f7",
-  "theme_color": "#006666",
+  "background_color": "#0E1A2E",
+  "theme_color": "#0E1A2E",
   "icons": [
     {
       "src": "rakwalkin.png",
